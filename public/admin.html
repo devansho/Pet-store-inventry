@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Admin Add Product</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+  <h1>Add New Product</h1>
+  <nav>
+    <a href="index.html">Purchase Page</a> |
+    <a href="admin.html">Add Product (Admin)</a> |
+    <a href="stock.html">Pet Food Stock</a>
+  </nav>
+</header>
+<main>
+  <form id="addProductForm">
+    <input type="text" id="name" placeholder="Product Name" required />
+    <textarea id="description" placeholder="Description" required></textarea>
+    <input type="number" id="price" placeholder="Price" min="0" required />
+    <input type="number" id="stock" placeholder="Stock" min="0" required />
+    <button type="submit">Add Product</button>
+  </form>
+  <div id="responseMsg"></div>
+</main>
+<script src="admin.js"></script>
+</body>
+</html>
